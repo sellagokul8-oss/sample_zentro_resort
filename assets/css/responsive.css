@@ -1,0 +1,54 @@
+/* =====================================================
+   ZENTRO RESORT — Responsive Overrides
+   ===================================================== */
+
+/* ── Tablet & below ───────────────────────────────────── */
+@media (max-width: 1199.98px) {
+  .g-grid { column-count: 2; }
+  .admin-shell { grid-template-columns: 220px 1fr; }
+}
+
+/* ── Mobile ───────────────────────────────────────────── */
+@media (max-width: 991.98px) {
+  .admin-shell { grid-template-columns: 1fr; }
+  .admin-aside { height: auto; position: relative; }
+  .hero-inner { padding: 7rem 0 3rem; }
+  .booking-widget { margin-top: 2rem; }
+  h1 { font-size: clamp(2.2rem, 7vw, 3.5rem); }
+  .section { padding: 4rem 0; }
+}
+
+@media (max-width: 767.98px) {
+  .g-grid { column-count: 2; }
+  .stats h3 { font-size: 2.4rem; }
+  .hero p.lead { font-size: 0.95rem; }
+  .z-footer { padding: 3.5rem 0 2rem; }
+  .auth-card { padding: 2rem 1.5rem; }
+}
+
+@media (max-width: 575.98px) {
+  .g-grid { column-count: 1; }
+  .booking-widget { padding: 1.2rem; }
+  .btn-gold, .btn-ghost { font-size: 0.78rem; padding: 0.75rem 1.25rem; }
+  .hero-inner { padding: 6rem 0 2.5rem; }
+  .float-wa, .float-top { width: 48px; height: 48px; right: 1rem; }
+  .float-top { bottom: 5.5rem; }
+  .float-wa { bottom: 1rem; }
+}
+
+/* ── Dark mode nav fix ────────────────────────────────── */
+body.theme-dark .z-nav.is-light { color: var(--z-ink); }
+body.theme-dark .booking-widget {
+  background: rgba(22,19,16,.95);
+  border-color: rgba(255,255,255,.08);
+}
+body.theme-dark .booking-widget input,
+body.theme-dark .booking-widget select { color: var(--z-ink); }
+body.theme-dark .room-card { background: var(--z-surface); }
+
+/* ── Print ────────────────────────────────────────────── */
+@media print {
+  .z-nav, .z-footer, .float-wa, .float-top, .page-loader { display: none !important; }
+  body { background: #fff; color: #000; }
+  a { color: #000; text-decoration: underline; }
+}
