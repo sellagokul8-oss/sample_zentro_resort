@@ -1,0 +1,6 @@
+
+Action: file_editor create /app/zentro-resort/robots.txt --file-text "User-agent: *
+Allow: /
+Sitemap: /sitemap.xml
+"
+Observation: Create successful: /app/zentro-resort/robots.txt
